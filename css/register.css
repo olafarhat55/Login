@@ -1,0 +1,24 @@
+body {
+    background: #24353f;
+}
+
+.form-control {
+  background-color: transparent !important; 
+  color: white !important;                 
+}
+
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7); 
+}
+
+
+h1{
+    color: #1898AD;
+}
+
+#submitBtn:hover{
+    background-color: #1898AD;
+    
+    
+}
